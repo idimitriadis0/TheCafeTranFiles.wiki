@@ -3,7 +3,7 @@ In this Wiki, you will find the following reference files for [CafeTran Espresso
 - [ChangeLog](https://github.com/idimitriadis0/TheCafeTranFiles/wiki/0-ChangeLog)
 - [Preferences](https://github.com/idimitriadis0/TheCafeTranFiles/wiki/1-Preferences)
 - [Menu and Interface](https://github.com/idimitriadis0/TheCafeTranFiles/wiki/2-Menu-and-Interface)
-- [TM options](hhttps://github.com/idimitriadis0/TheCafeTranFiles/wiki/3-TM-options)
+- [TM options](https://github.com/idimitriadis0/TheCafeTranFiles/wiki/3-TM-options)
 - [File formats](https://github.com/idimitriadis0/TheCafeTranFiles/wiki/4-File-formats)
 
 Some additional official CafeTran resources:
