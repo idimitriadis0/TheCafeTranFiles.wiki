@@ -8,7 +8,7 @@ In this Wiki, you will find the following reference files for [CafeTran Espresso
 
 Some additional official CafeTran resources:
 
-- [CafeTran home page](https://www.cafetran.com/)
+- [Home page](https://www.cafetran.com/)
 - [Download CafeTran](https://www.cafetran.com/#download)
 - [Knowledge Base - Solutions](https://cafetran.freshdesk.com/support/solutions)
 - [Forum](https://cafetran.freshdesk.com/support/discussions)
