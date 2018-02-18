@@ -6,7 +6,7 @@ In this Wiki, you will find the following reference files for [CafeTran Espresso
 - [TM options](https://github.com/idimitriadis0/TheCafeTranFiles/wiki/3-TM-options)
 - [File formats](https://github.com/idimitriadis0/TheCafeTranFiles/wiki/4-File-formats)
 
-Some additional official CafeTran resources:
+Some additional official CafeTran Espresso resources:
 
 - [Home page](https://www.cafetran.com/)
 - [Download CafeTran](https://www.cafetran.com/#download)
