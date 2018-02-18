@@ -1,10 +1,10 @@
 In this Wiki, you will find the following reference files for [CafeTran Espresso](https://www.cafetran.com/):
 
-- [ChangeLog](https://github.com/idimitriadis0/TheCafeTranFiles/wiki/CafeTran-Espresso-%7C-ChangeLog) - Keep track of the latest CafeTran developments.
-- [Preferences](https://github.com/idimitriadis0/TheCafeTranFiles/wiki/CafeTran-Espresso-%7C-File-formats) - A tour of CafeTran’s Preferences (Options), with descriptions and additional insights along the way.
-- [Menu and Interface](https://github.com/idimitriadis0/TheCafeTranFiles/wiki/CafeTran-Espresso-%7C-Menu-and-Interface) - An illustrated trip to CafeTran’s interface and menus.
-- [TM options](https://github.com/idimitriadis0/TheCafeTranFiles/wiki/3-TM-options) - An overview of CafeTran’s all important Translation Memory options.
-- [File formats](https://github.com/idimitriadis0/TheCafeTranFiles/wiki/4-File-formats) - Natively supported file formats in CafeTran, compatibility information for external bilingual projects (files and packages), and solutions to handle yet unsupported file types.
+- [ChangeLog](https://github.com/idimitriadis0/TheCafeTranFiles/wiki/CafeTran-Espresso-%7C-ChangeLog)
+- [Preferences](https://github.com/idimitriadis0/TheCafeTranFiles/wiki/CafeTran-Espresso-%7C-File-formats)
+- [Menu and Interface](https://github.com/idimitriadis0/TheCafeTranFiles/wiki/CafeTran-Espresso-%7C-Menu-and-Interface)
+- [TM options](https://github.com/idimitriadis0/TheCafeTranFiles/wiki/3-TM-options)
+- [File formats](https://github.com/idimitriadis0/TheCafeTranFiles/wiki/4-File-formats)
 
 Some additional official CafeTran resources:
 
