@@ -5,6 +5,7 @@ In this wiki, you will find TheCafeTranFiles, reference documents for [CafeTran 
 - [Menu and Interface](https://github.com/idimitriadis0/TheCafeTranFiles/wiki/2-Menu-and-Interface)
 - [TM options](https://github.com/idimitriadis0/TheCafeTranFiles/wiki/3-TM-options)
 - [File formats](https://github.com/idimitriadis0/TheCafeTranFiles/wiki/4-File-formats)
+- [Project templates](https://github.com/idimitriadis0/TheCafeTranFiles/wiki/5-Project-templates)
 
 Some additional official CafeTran Espresso resources:
 
