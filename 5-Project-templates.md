@@ -61,7 +61,9 @@ Since project templates store content accessible through the Dashboard, as well 
 
 - **Actions from the Dashboard:**  Many template-related settings are directly accessible via the Dashboard, which acts as a template editor.
 
-  - **Resources:** You can choose which resources will be selected by default. If you have many web resources, are working in multiple language combinations, or want to use client-specific recources, you can also remove non-relevant resources and add those that you wish to use.
+  - **Resources:** You can choose which resources will be selected by default. If you have many web resources, are working in multiple language combinations, or want to use client-specific resources, you can also remove non-relevant resources and add those that you wish to use.
+
+  You can choose which resources will be selected by default. If you have many web resources, are working in multiple language combinations, or want to use client-specific resources, you can also remove non-relevant resources and add those that you wish to use.
 
   To remove a web resource or a TM/glossary (except the Project memory/glossary), right-click on it and select "Remove from the Dashboard".
 
