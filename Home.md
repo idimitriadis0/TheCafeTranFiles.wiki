@@ -1,4 +1,4 @@
-In this wiki, you will find TheCafeTranFiles, reference documents for [CafeTran Espresso](https://www.cafetran.com/), the cross-platform computer-assisted translation (CAT) tool:
+In this wiki, you will find **TheCafeTranFiles**, reference documents for [CafeTran Espresso](https://www.cafetran.com/), the cross-platform computer-assisted translation (CAT) tool:
 
 - [ChangeLog](https://github.com/idimitriadis0/TheCafeTranFiles/wiki/0-ChangeLog)
 - [Preferences](https://github.com/idimitriadis0/TheCafeTranFiles/wiki/1-Preferences)
