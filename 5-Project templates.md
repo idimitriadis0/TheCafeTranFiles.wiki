@@ -62,7 +62,7 @@ Since project templates store content accessible through the Dashboard, as well 
 - **Actions from the Dashboard:**  Many template-related settings are directly accessible via the Dashboard, which acts as a template editor.
 
   - **Resources:**
-    - You can choose which resources will be selected by default. If you have many web resources, are working in multiple language combinations, or want to use client-specific recources, you can also remove non-relevant resources and add those that you wish to use.
+    - You can choose which resources will be selected by default. If you have many web resources, are working in multiple language combinations, or want to use client-specific resources, you can also remove non-relevant resources and add those that you wish to use.
     - To remove a web resource or a TM/glossary (except the Project memory/glossary), right-click on it and select "Remove from the Dashboard".
     - To add a TM or glossary, use the "Add memory" and "Add glossary" buttons. You can also add TMs by drag-and-dropping the TMX file.
     - To add web resources, you need to either close the Dashboard (Dashboard menu > Close Dashboard) or open an existing project, and open the resources you wish to add (Resources > Web). You can also create new web resources from here (Resources > Add web resource). After opening the resource(s) you wish to add to the Dashboard, close the Project (Project > Close project). The opened/added resources will now be present in the Dashboard.
@@ -73,7 +73,7 @@ Since project templates store content accessible through the Dashboard, as well 
 
   - **Workflow:**  If you wish to create a template for a specific workflow, select the workflow in Dashboard menu > Project type before saving the template. The Dashboard reverts to the default workflow (Translate a document) when you close a project.
 
-- **Actions from an open project:** In addition to the above actions, you can save the template after closing a project which features the desired settings (if no project has the required characteristics, you can simply create an dummy one).
+- **Actions from an open project:** In addition to the above actions, you can save the template after closing a project which features the desired settings (if no project has the required characteristics, you can simply create an dummy one). Note: To save all related settings, it is preferable to Quit CafeTran, reopen the program, then save the Template.
 
   - From an open project (or by closing the Dashboard), you can **add web resources** to the Dashboard (all open resources will be displayed there upon closing the project), see explanations above (Actions from the Dashboard > Resources).
 
