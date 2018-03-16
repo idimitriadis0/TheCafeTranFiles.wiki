@@ -6,6 +6,7 @@ In this wiki, you will find **TheCafeTranFiles**, reference documents for [CafeT
 - [TM options](https://github.com/idimitriadis0/TheCafeTranFiles/wiki/3-TM-options)
 - [File formats](https://github.com/idimitriadis0/TheCafeTranFiles/wiki/4-File-formats)
 - [Project templates](https://github.com/idimitriadis0/TheCafeTranFiles/wiki/5-Project-templates)
+- [Getting comfortable](https://github.com/idimitriadis0/TheCafeTranFiles/wiki/6-Getting-comfortable)
 
 Some additional official CafeTran Espresso resources:
 
