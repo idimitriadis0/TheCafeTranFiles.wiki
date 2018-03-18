@@ -1,12 +1,12 @@
 In this wiki, you will find **TheCafeTranFiles**, reference documents for [CafeTran Espresso](https://www.cafetran.com/), the cross-platform computer-assisted translation (CAT) tool:
 
-- [ChangeLog](https://github.com/idimitriadis0/TheCafeTranFiles/wiki/0-ChangeLog)
+- [CafeTran Espresso ChangeLog](https://github.com/idimitriadis0/TheCafeTranFiles/wiki/0-ChangeLog)
 - [Preferences](https://github.com/idimitriadis0/TheCafeTranFiles/wiki/1-Preferences)
 - [Menu and Interface](https://github.com/idimitriadis0/TheCafeTranFiles/wiki/2-Menu-and-Interface)
 - [TM options](https://github.com/idimitriadis0/TheCafeTranFiles/wiki/3-TM-options)
 - [File formats](https://github.com/idimitriadis0/TheCafeTranFiles/wiki/4-File-formats)
 - [Project templates](https://github.com/idimitriadis0/TheCafeTranFiles/wiki/5-Project-templates)
-- [Getting comfortable](https://github.com/idimitriadis0/TheCafeTranFiles/wiki/6-Getting-comfortable)
+- [Getting comfortable](https://github.com/idimitriadis0/TheCafeTranFiles/wiki/6-Getting-comfortable) (for beginners)
 
 Some additional official CafeTran Espresso resources:
 
