@@ -8,6 +8,8 @@ In this wiki, you will find **TheCafeTranFiles**, reference documents for [CafeT
 - [Project templates](https://github.com/idimitriadis0/TheCafeTranFiles/wiki/5-Project-templates)
 - [Getting comfortable](https://github.com/idimitriadis0/TheCafeTranFiles/wiki/6-Getting-comfortable) (for beginners)
 
+For offline reading, you can download TheCafeTranFiles in Markdown and PDF format at the [Code section](https://github.com/idimitriadis0/TheCafeTranFiles).
+
 Some additional official CafeTran Espresso resources:
 
 - [Home page](https://www.cafetran.com/)
