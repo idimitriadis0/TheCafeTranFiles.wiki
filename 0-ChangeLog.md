@@ -100,8 +100,10 @@ Keep track of the latest CafeTran developments.
 
 To get notified about new CafeTran updates, use the "Follow" button in the [CafeTran News page](https://cafetran.freshdesk.com/support/discussions/forums/6000148195).
 
-*This ChangeLog is being curated by [Jean Dimitriadis](https://www.proz.com/translator/2042360) (EN-FR/EL-FR translator).
+*The ChangeLog is being curated by [Jean Dimitriadis](https://www.proz.com/translator/2042360) (EN-FR/EL-FR translator).
 Entries from 20130701 through to 20151128 have been curated by [Michael Beijer](http://beijer.uk) and [Hans Lenting](http://www.niederlaendisch.nl/).*
+
+*This document is being updated with every CafeTran update announcement*
 
 <!--- Shortened link to this document: --->
 
@@ -112,6 +114,10 @@ Entries from 20130701 through to 20151128 have been curated by [Michael Beijer](
 - Check for the maximum difference in length between source and target segments (menu QA > Length difference check).
 - Check for the maximum number of characters in the target segments (menu QA > Maximum segment length check).
 - Check for the consistency of non-translatable fragments in the source and target segments (menu QA > Non-translatable fragments check).
+
+The new build (**2018061501**) of update 10 is available. It adds the editor's support for the Windows context menu key found on some keyboards.
+
+The issue with double percentage symbol for context matches in the Matchboard is fixed in the latest build (**2018062001**).
 
 ## 2018 Akua Update 9 (20180604)
 
