@@ -109,6 +109,16 @@ Entries from 20130701 through to 20151128 have been curated by [Michael Beijer](
 
 **Important! Please complete all your translation projects in your current CafeTran version before updating.**
 
+## 2018 Akua Update 11 (20180730)
+
+- Some improvements to the LibreOffice filter.
+- Import of the editable drawings in the Ms Excel filter.
+- Display of regular expression matches instead of the regular expression patterns in the Matchboard.
+- Corrected project's language code for Irish Gaelic.
+- New QA > Length difference check in the number of characters
+- New Filter > Segments with numbers.
+- Fixed an issue while closing resources with duplicate names.
+
 ## 2018 Akua Update 10 (20180612)
 
 - Check for the maximum difference in length between source and target segments (menu QA > Length difference check).

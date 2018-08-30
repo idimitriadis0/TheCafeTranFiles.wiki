@@ -10,9 +10,9 @@ In this wiki, you will find **TheCafeTranFiles**, reference documents for [CafeT
 
 For offline reading, you can download TheCafeTranFiles in Markdown and PDF format at the [Code section](https://github.com/idimitriadis0/TheCafeTranFiles).
 
-Some additional official CafeTran Espresso resources:
+Below, you will find some official CafeTran Espresso resources:
 
-- [Home page](https://www.cafetran.com/)
+- [CafeTran's home page](https://www.cafetran.com/)
 - [Download CafeTran](https://www.cafetran.com/#download)
 - [Knowledge Base - Solutions](https://cafetran.freshdesk.com/support/solutions)
 - [Forum](https://cafetran.freshdesk.com/support/discussions)
