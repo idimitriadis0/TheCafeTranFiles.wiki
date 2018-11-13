@@ -21,7 +21,7 @@
 
 # CAFETRAN ESPRESSO - Translation Memories options
 
-*Updated for CafeTran Espresso 2018 - Akua Update 11 (build 2018082501)*
+*Updated for CafeTran Espresso 2019 - Forerunner (build 2018110802)*
 
 This document offers an overview of CafeTran’s Translation Memory options.
 
@@ -77,7 +77,7 @@ Quickly check or change the priority level for the TM, which can also be set via
 
 **Compare with target segment** = If enabled, this option shows the red “Different translation” warning in the TM tab for Exact matches. It can also be set for individual TMs after the right-click.
 
-**Recall memory**= Recall the contents of the selected database table to this translation memory in the lexical context of the current project. Also available through Memory > Recall memory. This is the same as selecting a Total Recall table to recall from the Dashboard.
+**Recall memory** = Recall the contents of the selected database table to this translation memory in the lexical context of the current project. Also available through Memory > Recall memory. This is the same as selecting a Total Recall table to recall from the Dashboard.
 
 **Store memory in Total Recall** = Save the currently selected translation memory in a Total Recall database table. Also available through Memory > Store memory in Total Recall.
 
@@ -158,7 +158,7 @@ Related links:
 
 When this option is selected, CafeTran will analyze the beginnings of words (here called prefixes) and discard any endings responsible for inflection of words. It is an option which increases significantly the number of hits for highly inflected languages. The length of prefixes is set by a percentage number. The bigger the percent number the longer the prefix of words which the program will analyze. The length can also be fixed, when the “fixed” option selected, instead of a set percentage length. It means that all the words will have the minimal prefix length, no matter their actual length.
 
-Note: As the "Prefix length" option for Glossaries (Preferences > Glossary > Prefix matching) is shared with TM fragments, for glossaries, you can adjust the prefix length in the options for the memory.
+Note: As the "Minimal prefix length" option for Glossaries (Preferences > Glossary > Minimal prefix matching) is shared with TM fragments, for glossaries, you can adjust the prefix length in the options for the memory.
 
 A note on Custom prefixes:
 If the inflection of a word is too high for automatic prefix matching you can enter your terms to the memory determining the prefix of a word manually. This is done by inserting the pipe character | at the end of a prefix in a word. For example, the Polish phrase "piękny dzień" (a beautiful day) has a highly inflected word "dzień" occuring in a number of various cases (dnia, dni, dniom). If you insert the pipe characters at the following positions - "pięk|ny d|zień", CafeTran will also recognize other forms of the phrase (pięknego dnia, pięknych dni etc.). Note that inserting the pipe character at the first word in the phrase - "pięk|ny" is op-tional since its inflection is quite regular and CafeTran should recognize its prefix automatically .
