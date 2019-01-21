@@ -44,6 +44,9 @@
 			- [Mac String Resources (.strings)](#mac-string-resources-strings)
 			- [Android (and other) XML files (.xml)](#android-and-other-xml-files-xml)
 			- [String resource header (.loc)](#string-resource-header-loc)
+		- [Subtitles](#subtitles)
+			- [Subtitles (.srt)](#subtitles-srt)
+			- [Subtitles (.itt)](#subtitles-itt)
 		- [Paper document workflow](#paper-document-workflow)
 			- [Image (.jpg/gif/bmp/png)](#image-jpggifbmppng)
 	- [2. EXTERNAL PROJECTS](#2-external-projects)
@@ -104,14 +107,13 @@
 		- [DWG (AutoCAD)](#dwg-autocad)
 		- [PO](#po)
 		- [JSON](#json)
-		- [SRT](#srt)
 		- [EPUB / MOBI / AZW / e-book](#epub-mobi-azw-e-book)
 			- [EPUB](#epub)
 			- [MOBI / AZW / AZW3](#mobi-azw-azw3)
 			- [IBOOKS](#ibooks)
 		- [TIPP (Packages)](#tipp-packages)
 	- [4. SOLUTIONS](#4-solutions)
-		- [MateCat (Recommended)](#matecat-recommended)
+		- [MateCat](#matecat)
 			- [MateCat file formats](#matecat-file-formats)
 		- [MateCat filters](#matecat-filters)
 			- [Online](#online)
@@ -134,13 +136,11 @@
 
 # CAFETRAN ESPRESSO - FILE FORMATS
 
-*Updated for CafeTran Espresso 2019 - Forerunner (build 2018110802)*
-
-*This file receives regular updates every two-three months*.
-
-*To keep track of the latest CafeTran developments, review (and subscribe to) the [official update annoucements](https://cafetran.freshdesk.com/support/discussions/forums/6000148195) or the aggregated [ChangeLog](https://github.com/idimitriadis0/TheCafeTranFiles/wiki/0-ChangeLog).*
+*Updated for CafeTran Espresso 2019  - Croissant 10.0 (20190117)*
 
 This document aims to cover natively supported file formats in CafeTran, provide compatibility information for external bilingual projects (files and packages), and discuss solutions to handle not yet supported file types.
+
+*To keep track of the latest CafeTran developments, review (and subscribe to) the [official update annoucements](https://cafetran.freshdesk.com/support/discussions/forums/6000148195) or the aggregated [ChangeLog](https://github.com/idimitriadis0/TheCafeTranFiles/wiki/0-ChangeLog).*
 
 *Curated by [Jean Dimitriadis](https://www.proz.com/translator/2042360) (EN-FR/EL-FR translator).*
 
@@ -160,7 +160,7 @@ Finally, additional workflows make it possible to translate images and scanned/p
 
 ## File formats overview
 
-![CafeTran Espresso - Supported file formats](https://i.imgur.com/pAVmCkO.png)
+![CafeTran Espresso - Supported file formats](https://i.imgur.com/WmHwk4T.png)
 
 **CT uses a native filter for external formats marked with an asterisk.*
 
@@ -204,6 +204,8 @@ Here is the list of native file type filters CafeTran offers when creating a new
  - InDesign (.inx)
  - InDesign (.idml)
  - FrameMaker (.mif)
+ - Subtitles (.srt)
+ - Subtitles (.itt)
  - Java Properties (.properties)
  - Windows .NET Resources (.resx)
  - Mac String Resources (.strings)
@@ -258,13 +260,14 @@ Notes:
 
 - MS Excel files containing macros **.xlsm** are also handled via this filter (although the file type might need to be selected manually).
 
-![Excel file filter options](https://i.imgur.com/ePfZ2mA.png)
+![Excel file filter options](https://i.imgur.com/lyzEJ1X.png)
 
 - When you choose the **Excel filter**, you have access to the following Filter options:
 
-	 - **Import source column**: allows you to specify from which column(s) to import source text
-	 - **Import target column**: allows you to specify from which column(s) you wish to import content in the translated segments. Note: If you define two Excel columns for import separately (in two Import fields of the filter), the second column is to be imported for the review of the existing translation. Only existing rows (not empty cells) will be imported if you define an Import target column. If you specify two import columns separately, leave the export column empty.
-	 - **Export column**: allows you to specify to which column(s) you want to export your translation
+   - **Import source column**: allows you to specify from which column(s) to import source text
+    - **Import target column**: allows you to specify from which column(s) you wish to import content in the translated segments. Note: If you define two Excel columns for import separately (in two Import fields of the filter), the second column is to be imported for the review of the existing translation. Only existing rows (not empty cells) will be imported if you define an Import target column. If you specify two import columns separately, leave the export column empty.
+    - **Import notes column:** allows you to define a column that will be imported in the form of Notes in CafeTran.
+    - **Export column**: allows you to specify to which column(s) you want to export your translation.
 
 - CafeTran imports only visible (not hidden) columns, rows or sheets. Hiding these in Excel before starting a project allows you to filter out content that you don't wish to translate.
 
@@ -435,6 +438,20 @@ The XML filter can be used to localize Android applications, among other content
 #### String resource header (.loc)
 
 String resource header files are used for localization of programs written in C or C++ language.
+
+### Subtitles
+
+Subtitling offline or online software is often used not only to create, edit, and time code, but also to translate subtitles, including SubRip files, because it integrates video and audio context and offers various features specific to subtitling.
+
+For those wishing to translate subtitling files in CafeTran Espresso, the developer has recently added support for SRT and ITT files. The program can also open videos (Resources > Open movie) and offers access to YouTube as a Web resource (Resources > Web > YouTube.)
+
+#### Subtitles (.srt)
+
+SubRip Text files.
+
+#### Subtitles (.itt)
+
+iTunes Timed Text files.
 
 ### Paper document workflow
 
@@ -1002,7 +1019,7 @@ You may come across translation projects which require handling various yet unsu
 
 PDF (Portable Document Format) represents a difficult format to deal with. You should ask your client for the editable file that generated the PDF file instead. If this is not possible, different strategies and solutions exist for editable and non-editable PDF documents, some of which are presented below.
 
-- **CafeTran**
+- **CafeTran Espresso**
 
 CafeTran does not offer OCR, but can handle editable PDFs with its **Translate through Clipboard** workflow (either exporting to MS Word, OO/LO Writer or directly pasting the translation into a dedicated PDF editor) and short non-editable (scanned) PDFs with its **Translate paper document** workflow.
 
@@ -1243,14 +1260,6 @@ JavaScript Object Notation (JSON) files are not directly supported by CafeTran.
 
 CAT tools that allow you to handle JSON files via a round trip: MateCat, Wordfast Pro, memoQ, Swordfish, SDL Trados Studio (via an Open Exchange application). Okapi Framework can also help prepare files for translation and then back to the original format.
 
-### SRT
-
-SubRip (.srt) is a simple plain text subtitling format.
-
-Subtitling offline or online software is often used not only to create, edit, and time code, but also to translate subtitles, including SubRip files, because it integrates video and audio context and offers various features specific to subtitling.
-
-Those wishing to translate SRT files in CafeTran should prepare them in another tool such as: MateCat, Wordfast Pro 3, Okapi Framework, Memsource, SDL Trados Studio.
-
 ### EPUB / MOBI / AZW / e-book
 
 *Report any issues as described in the Feedback section of this document*
@@ -1344,7 +1353,7 @@ In this workflow, View > Detached windows can help you arrange your screen to in
 Related links:
 [Basic Clipboard Workflow](https://cafetran.freshdesk.com/solution/articles/6000108822-basic-workflow).
 
-### MateCat (Recommended)
+### MateCat
 
 MateCat is a free online CAT tool* which handles no less than 70 different formats and offers an excellent and easy way to translate file types for which CafeTran does not yet offer native support, acting as an additional file filter.
 
@@ -1554,7 +1563,7 @@ If you own a Déjà Vu license, you can use this CAT tool to create projects whi
 
 Related links:
 [Déjà Vu - Supported File Formats](https://atrilsolutions.zendesk.com/hc/en-us/articles/205383202-Supported-File-Formats)
-Déjà Vu - [Supported Formats And How To Use Them](https://atrilsolutions.zendesk.com/hc/en-us/sections/201686442-Supported-formats-and-how-to-use-them)
+[Déjà Vu - Supported Formats And How To Use Them](https://atrilsolutions.zendesk.com/hc/en-us/sections/201686442-Supported-formats-and-how-to-use-them)
 
 ## LIST OF CHANGES
 
@@ -1564,6 +1573,7 @@ Déjà Vu - [Supported Formats And How To Use Them](https://atrilsolutions.zende
 - 20180621 Updated for CafeTran Espresso 2018 - Akua Update 10
 - 20180830 Updated for CafeTran Espresso 2018 - Akua Update 11
 - 20180831 Updated for CafeTran Espresso 2018 - Akua Update 11 - Added section for SVG filter in Supported file formats, Adobe Illustrator (AI) in Unsupported formats, and Smartcat in Solutions
+- 20190121 Updated for CafeTran Espresso 2019  - Croissant 10.0
 
 ## Feedback
 

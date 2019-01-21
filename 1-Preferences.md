@@ -54,6 +54,7 @@
 		- [Automatic memory matching:](#automatic-memory-matching)
 		- [Copy source to target during segmentation](#copy-source-to-target-during-segmentation)
 		- [Transfer source to empty target during translation](#transfer-source-to-empty-target-during-translation)
+		- [Shared export folder](#shared-export-folder)
 		- [Replace characters at source transfer:](#replace-characters-at-source-transfer)
 	- [PROMPTER](#prompter)
 		- [Prompt phrases](#prompt-phrases)
@@ -165,13 +166,11 @@
 
 # CAFETRAN ESPRESSO - PREFERENCES
 
-*Updated for CafeTran Espresso 2019 - Forerunner (build 2018110802)*
+*Updated for CafeTran Espresso 2019  - Croissant 10.0 (20190117)*
 
 This reference document offers a tour of CafeTran’s Preferences and describes each item’s function, providing additional information along the way.
 
 *Curated by [Jean Dimitriadis](https://www.proz.com/translator/2042360) (EN-FR/EL-FR translator).*
-
-*This file receives regular updates every two-three months*.
 
 *To keep track of the latest CafeTran developments, review (and subscribe to) the [official update annoucements](https://cafetran.freshdesk.com/support/discussions/forums/6000148195) or the aggregated [ChangeLog](https://github.com/idimitriadis0/TheCafeTranFiles/wiki/0-ChangeLog).*
 
@@ -523,7 +522,7 @@ Related links:
 
 ## WORKFLOW
 
-![Workflow pane](https://i.imgur.com/m71yg1s.png)
+![Workflow pane](https://i.imgur.com/FwCpSRJ.png)
 
 This pane includes some options related to various CafeTran workflows. Workflows can be selected from the drop-menu available in the Dashboard.
 
@@ -618,6 +617,12 @@ Checkbox, OFF by default
 If this option is ON, CafeTran copies the content of the source segment to each empty target segment you visit during the translation.
 
 Note: To transfer source segments to all target segments, you can also use Task > Transfer source segments to target segments.
+
+### Shared export folder
+
+Checkbox, OFF by default
+
+This option lets you export target documents into a shared folder - across multiple projects.  After turning this option ON, CafeTran remembers the last Export location for the subsequent projects.
 
 ### Replace characters at source transfer:
 
@@ -1385,7 +1390,7 @@ Clicking any item of the list opens a **keyboard shortcuts window,** which allow
 
 Don’t be afraid to customize them to your liking.
 
-Below, you will find the default keyboard shortcuts (in GNU/Linux and Windows, since they are different for OS X), along with their explanation. An additional section lists shortcuts found elsewhere:
+Below, you will find the **default keyboard shortcuts** (for GNU/Linux, Windows and Mac unless specified in parenthesis), along with their explanation. An additional section lists shortcuts found elsewhere:
 
 **Add checked segment to memory and go to next segment**	Ctrl+Shift+Enter
 
@@ -1399,19 +1404,19 @@ Add your translation of this segment to your translation memories, mark the segm
 
 Also in Action menu.
 
-**Add fragment to memory**	Alt+M
+**Add fragment to memory**	Alt+M (Mac: ⌃+⌥+M)
 
 Create a new translation memory fragment. Any highlighted portion of the source/target segments will be preset in the resulting “New fragment” dialog.
 
 Also in Action menu.
 
-**Add segment note**	Alt+N
+**Add segment note**	Alt+N (Mac: ⌃+⌥+N)
 
 Add an annotation about this segment; it will appear below the segment in the grid pane, marked with an “N”.
 
 Also in Action menu.
 
-**Add segment to memory and go to next segment**	Alt+Down
+**Add segment to memory and go to next segment**	Alt+Down (Mac: ⌃+⌥+↓)
 
 Add your translation of this segment to your translation memories, and move on to the next segment in the source document.
 
@@ -1429,7 +1434,7 @@ Add a selected fragment of the segment to abbreviations.
 
 Also in Resources > Abbreviations submenu.
 
-**Add selection to non-translatable fragments**	Alt+P
+**Add selection to non-translatable fragments**	Alt+P (Mac: ⌃+⌥+P)
 
 Add a selected fragment of the segment to non-translatable fragments.
 
@@ -1441,7 +1446,7 @@ Add a selected fragment of the segment to text shortcuts. It will create a text 
 
 Also in Resources > Text shortcuts submenu.
 
-**Add term to glossary**	Alt+G
+**Add term to glossary**	Alt+G (Mac: ⌃+⌥+G)
 
 Create a new glossary entry. Any highlighted portion of the source/target segments will be preset in the resulting “New term” dialog.
 
@@ -1461,15 +1466,15 @@ Include all segments (Remove filters).
 
 Also in Filter menu.
 
-**Alternative translation**	Alt+T
+**Alternative translation**	Alt+T (Mac: ⌃+⌥+T)
 
 Also in Action menu.
 
-**Bold**	Ctrl+B
+**Bold**	Ctrl+B (Mac: ⌘+B)
 
 Also in Edit > Target segment submenu and context menu (right click) in the target language box.
 
-**Bookmark segment**	Alt+B
+**Bookmark segment**	Alt+B (Mac: ⌃+⌥+B)
 
 Bookmark the current segment. A letter “B” will appear next to the segment number in the segment grid.
 
@@ -1527,7 +1532,7 @@ Perform a search through the Desktop search tool.
 
 Also through the dedicated Quick search bar button (only available if DST already set).
 
-**Documents…**	Ctrl+D
+**Documents…**	Ctrl+D (Mac: ⌘+D)
 
 Open a dialog listing all project source documents, and choose which one to actively display within CafeTran.
 
@@ -1539,19 +1544,19 @@ Exit CafeTran Espresso.
 
 Also in Project menu.
 
-**Export current document**	Alt+End
+**Export current document**	Alt+End (Mac: ⌃+⌥+↘)
 
 Export a translated copy of only the document currently-active in the CafeTran interface.
 
 Also in Project > Export and exchange submenu.
 
-**Find in page**	Ctrl+Alt+F
+**Find in page**	Ctrl+Alt+F (Mac: ⌘+⌥+F)
 
 Perform the search for a word in the loaded web page and highlight the result.
 
 Also in Edit menu.
 
-**Find…**	Ctrl+F
+**Find…**	Ctrl+F (Mac: ⌘+F)
 
 Open the “Find and replace” dialog, which provides extensive options for searching resources and segments.
 
@@ -1581,7 +1586,7 @@ Hide starting and ending tags for the current segment.
 
 Also in Action > Tags submenu.
 
-**Hide source segment tags**	Ctrl+Alt+T
+**Hide source segment tags**	Ctrl+Alt+T (Mac: ⌃+⌥+T)
 
 Hide all the tags in the current source segment.
 
@@ -1593,25 +1598,25 @@ Hide all toolbars in the CafeTran Espresso interface.
 
 Also in View > Toolbars submenu.
 
-**Insert auto-assembling**	Alt+4
+**Insert auto-assembling**	Alt+4 (Mac: ⌃+⌥+4)
 
 Transfer the auto-assembling match to the target segment editor (if one exists).
 
 Also in Translate menu.
 
-**Insert fuzzy match 1**	Alt+1
+**Insert fuzzy match 1**	Alt+1 (Mac: ⌃+⌥+1)
 
 Transfer the first fuzzy match to the target segment editor (if one exists).
 
 Also in Translate menu.
 
-**Insert fuzzy match 2**	Alt+2
+**Insert fuzzy match 2**	Alt+2 (Mac: ⌃+⌥+2)
 
 Transfer the second fuzzy match to the target segment editor (if one exists).
 
 Also in Translate menu.
 
-**Insert fuzzy match 3**	Alt+3
+**Insert fuzzy match 3**	Alt+3 (Mac: ⌃+⌥+3)
 
 Transfer the third fuzzy match to the target segment editor (if one exists).
 
@@ -1635,11 +1640,11 @@ Insert a soft return special character at the current cursor position.
 
 Also in Edit > Target segment submenu.
 
-**Italic**	Ctrl+I
+**Italic**	Ctrl+I (Mac: ⌘+I)
 
 Also in Edit > Target segment submenu and context menu (right click) in the target language box.
 
-**Join segments** Alt+Up
+**Join segments** Alt+Up (Mac: ⌃+⌥+↑)
 
 Merge the contents of the next source segment into the currently-selected segment. The next segment will also be eliminated.
 
@@ -1693,13 +1698,13 @@ When enabled, tags can be added to the target segment simply by left-clicking wh
 
 Also in Action > Tags submenu and through the <> button in the target language box.
 
-**Move to the next segment**	Alt+Right
+**Move to the next segment**	Alt+Right (Mac: ⌃+⌥+→)
 
  Move to the next segment in the source document (without modifying your translation memories).
 
 Also in Action menu.
 
-**Move to the previous segment**	Alt+Left
+**Move to the previous segment**	Alt+Left (Mac: ⌃+⌥+←)
 
 Move to the previous segment in the source document (without modifying your translation memories).
 
@@ -1717,7 +1722,7 @@ Create a new notepad in the tabbed pane.
 
 Also in Resources > Notepad submenu.
 
-**New project…**	Ctrl+N
+**New project…**	Ctrl+N (Mac: ⌘+N)
 
 Create a new translation project. The current active project will be closed, and the Project Dashboard will be displayed.
 
@@ -1735,25 +1740,25 @@ Open an image file in the tabbed pane.
 
 Also in Resources > Notepad submenu.
 
-**Open memory…**	Alt+Shift+O
+**Open memory…**	Alt+Shift+O (Mac: ⌥+⇧+O)
 
 Browse for an existing translation memory file.
 
 Also in Memory menu.
 
-**Open project folder…**	Ctrl+O
+**Open project folder…**	Ctrl+O (Mac: ⌘+O)
 
 Browse for an existing translation project folder. The current active project will be closed upon opening a different project.
 
 Also in Project menu.
 
-**Preview current document**	Alt+D
+**Preview current document**	Alt+D (Mac: ⌃+⌥+D)
 
 Open a preview copy of the current document in an external program.
 
 Also in Project menu.
 
-**Print**	Ctrl+P
+**Print**	Ctrl+P (Mac: ⌘+P)
 
 Print the contents of the currently-selected tab.
 
@@ -1777,7 +1782,7 @@ Also in Project > Statistics submenu.
 
 Also in Edit > Find at cursor submenu and through the dedicated Project target button in the Quick search bar.
 
-**Quick search…**	Ctrl+Shift+F
+**Quick search…**	Ctrl+Shift+F (Mac: ⌘+⇧+F)
 
 Toggle the display of the Search bar to look up quickly in the project and resources.
 
@@ -1827,7 +1832,7 @@ Perform the most recent QA check again. Useful to re-check after correcting issu
 
 Also in QA menu.
 
-**Replace characters at source transfer**	Alt+R
+**Replace characters at source transfer**	Alt+R (Mac: ⌃+⌥+R)
 
 Replace characters defined in Edit> Option> Workflow tab> Replace characters at source transfer.
 
@@ -1849,13 +1854,13 @@ Also in View > Segment editors submenu.
 
 Also in Edit > Find at cursor submenu and through the dedicated Resources button in the Quick search bar.
 
-**Save all memories**	Alt+Shift+S
+**Save all memories**	Alt+Shift+S (Mac: ⌥+⇧+S)
 
 Save all open translation memories to disk.
 
 Also in Memory menu.
 
-**Save project**	Ctrl+S
+**Save project**	Ctrl+S (Mac: ⌘+S)
 
 Save the project. Glossaries are also saved, but translation memories are saved separately; they are configured to be automatically or manually saved.
 
@@ -1879,7 +1884,7 @@ Also in View menu.
 
 Also in Edit menu and with right click or context menu button on red underlined word.
 
-**Split segment** Alt+S
+**Split segment** Alt+S (Mac: ⌃+⌥+S)
 
  Split the currently-selected segment into two. The segment will be split at the current cursor location in the source segment editor above.
 
@@ -1929,55 +1934,55 @@ Search Total Recall target segments for contents of current selection in the sou
 
 Also in Edit > Find at cursor submenu and through the dedicated TR target button in the Quick search bar.
 
-**Transfer current tag**	Alt+9
+**Transfer current tag**	Alt+9 (Mac: ⌃+⌥+9)
 
 Transfer the current tag in the list of tags from the source segment to the target segment.
 
 Also in Action > Tags submenu.
 
-**Transfer DeepL MT** Alt+E
+**Transfer DeepL MT** Alt+E (Mac: ⌃+⌥+E)
 
 Transfer DeepL MT result to the target segment editor.
 
 Also in Translate menu.
 
-**Transfer Google MT** Alt+K
+**Transfer Google MT** Alt+K (Mac: ⌃+⌥+K)
 
 Transfer Google Translate MT result to the target segment editor.
 
 Also in Translate menu.
 
-**Transfer Microsoft MT**	Alt+J
+**Transfer Microsoft MT**	Alt+J (Mac: ⌃+⌥+J)
 
 Transfer Microsoft Translator MT result to the target segment editor.
 
 Also in Translate menu.
 
-**Transfer MT from web page**	Alt+V
+**Transfer MT from web page**	Alt+V (Mac: ⌃+⌥+V)
 
 Transfer the result of the machine translation on the selected MT website to the target segment editor. The transfer action can also be used when editors binding is off. See also [Machine Translation with MT Web Resources](https://cafetran.freshdesk.com/support/solutions/articles/6000186533-machine-translation-with-mt-web-resources).
 
 Also in Translate menu.
 
-**Transfer MyMemory MT**	Alt+H
+**Transfer MyMemory MT**	Alt+H (Mac: ⌃+⌥+H)
 
 Transfer MyMemory MT result to the target segment editor.
 
 Also in Translate menu.
 
-**Transfer source segment**	Alt+I
+**Transfer source segment**	Alt+I (Mac: ⌃+⌥+I)
 
 Transfer the (selected) source segment editor contents directly to the target segment editor.
 
 Also in Translate menu.
 
-**Transfer Yandex MT** Alt+Y
+**Transfer Yandex MT** Alt+Y (Mac: ⌃+⌥+Y)
 
 Transfer Yandex Translate MT result to the target segment editor.
 
 Also in Translate menu.
 
-**Translate selected fragment**	Alt+Enter
+**Translate selected fragment**	Alt+Enter (Mac: ⌃+⌥+⏎)
 
 Perform a resource search for the full source segment, or for a highlighted portion.
 
@@ -1995,7 +2000,7 @@ Also in Edit > Target segment submenu.
 
 Also in Edit > Target segment submenu.
 
-**Underline**	Ctrl+U
+**Underline**	Ctrl+U (Mac: ⌘+U)
 
 Also in Edit > Target segment submenu and context menu (right click) in the target language box.
 
@@ -2030,6 +2035,7 @@ Found in View > Toolbars > Hide toolbars.
 - 20180621 Updated for CafeTran Espresso 2018 - Akua Update 10
 - 20180831 Updated for CafeTran Espresso 2018 - Akua Update 11
 - 20181113 Updated for CafeTran Espresso 2019 - Forerunner
+- 20190121 Updated for CafeTran Espresso 2019 - Croissant 10.0
 
 ## Feedback
 

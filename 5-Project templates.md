@@ -58,10 +58,11 @@ Template-related actions are accessible via the Dashboard menu button:
 
 ![Dashboard menu button](https://i.imgur.com/R2Kxc0J.png)
 
-The two dropdown menu items related to templates are:
+The two drop-down menu items related to templates are:
 
-![Templates menu](https://i.imgur.com/sDnZ6OX.png)
+![Templates menu](https://i.imgur.com/b1TKt9W.png)
 
+- **Recent project templates** = Your recently used templates will be shown here.
 - **Open project templates** = Open an already saved project template. You will be asked to select which template file to open.
 - **Save project template** = Save a project template as an .xml file. You will be asked to select a location (and file name). The Save dialogue filters only .xml files. You can save changes to an existing project template by saving it under the same file name.
 
