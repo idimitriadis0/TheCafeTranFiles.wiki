@@ -1,6 +1,7 @@
 <!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
 
 - [CafeTran Espresso ChangeLog](#cafetran-espresso-changelog)
+	- [2019 10.6.3 Brownie (20191104)](#2019-1063-brownie-20191104)
 	- [2019 10.6.2 Brownie (20191023)](#2019-1062-brownie-20191023)
 	- [2019 10.6.1 Brownie (20191014)](#2019-1061-brownie-20191014)
 	- [2019 10.5.1 Croissant (20190909)](#2019-1051-croissant-20190909)
@@ -128,6 +129,12 @@ Entries from 20130701 through to 20151128 have been curated by [Michael Beijer](
 <!--- Shortened link to this document: --->
 
 **Important! Do not update before exporting your current projects. Please complete all your translation projects in your current CafeTran version before updating.**
+
+## 2019 10.6.3 Brownie (20191104)
+
+- Display of basic formatting (bold, underline and italic) in the grid for Word-based sdlxliff files.
+- Removed the Start button. Now, CafeTran begins the translation right after the creation of the new project.
+- Removed the exit confirmation panel when clicking at the Close window icon.
 
 ## 2019 10.6.2 Brownie (20191023)
 
