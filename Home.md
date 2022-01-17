@@ -6,9 +6,9 @@ In this wiki, you will find **TheCafeTranFiles**, reference documents for [CafeT
 - [TM options](https://github.com/idimitriadis0/TheCafeTranFiles/wiki/3-TM-options)
 - [File formats](https://github.com/idimitriadis0/TheCafeTranFiles/wiki/4-File-formats)
 - [Project templates](https://github.com/idimitriadis0/TheCafeTranFiles/wiki/5-Project-templates)
-- [Getting comfortable](https://github.com/idimitriadis0/TheCafeTranFiles/wiki/6-Getting-comfortable) (for beginners)
+- [Customizing CafeTran Espresso](https://github.com/idimitriadis0/TheCafeTranFiles/wiki/6-Customzing-CafeTran) (for new users)
 
-For offline reading, you can download TheCafeTranFiles in Markdown format at the [Code section](https://github.com/idimitriadis0/TheCafeTranFiles). An excellent Markdown reader: [Typora](https://typora.io/) (Windows, GNU/Linux, Mac).
+For offline reading, you can download TheCafeTranFiles in PDF or Markdown format at the [Code section](https://github.com/idimitriadis0/TheCafeTranFiles). A Markdown reader you can use: [Typora](https://typora.io/) (Windows, GNU/Linux, MacOS).
 
 Here are some official CafeTran Espresso resources:
 
