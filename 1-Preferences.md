@@ -40,7 +40,7 @@ General preferences pane allows you to set various CafeTran options and features
 
 Blank field by default.
 
-The username entered here will be stored as metadata in CafeTran’s XLIFF files or external bilingual files (in TMX files as well).
+The username entered here will be stored as metadata in CafeTran’s XLIFF files or external bilingual files (in TMX files as well) and used to set the author for the Tracked changes feature.
 
 **Database connection**
 
