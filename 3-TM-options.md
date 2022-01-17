@@ -196,10 +196,7 @@ If you have set a TXT file for Client and/or Subject in Preferences > Definition
 
 Default value: 1000.
 
-<!--- TODO add usage Note: --->
-
-Related links:
-[Recalling Segments in the Project Context](https://cafetran.freshdesk.com/support/solutions/articles/6000054018-recalling-segments-in-the-project-context)
+Related links: [Recalling Segments in the Project Context](https://cafetran.freshdesk.com/support/solutions/articles/6000054018-recalling-segments-in-the-project-context)
 
 All other TM and filter options are the same as those described above.
 
