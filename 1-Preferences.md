@@ -1,26 +1,3 @@
-<!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
-
-- [CAFETRAN ESPRESSO - PREFERENCES](#cafetran-espresso---preferences)
-  * [GENERAL](#general)
-    + [Segmentation](#segmentation)
-  * [DEFINITIONS](#definitions)
-  * [WORKFLOW](#workflow)
-  * [PROMPTER](#prompter)
-  * [AUTO-ASSEMBLING](#auto-assembling)
-  * [AUTO-PROPAGATION](#auto-propagation)
-  * [GLOSSARY](#glossary)
-  * [MEMORY](#memory)
-  * [MEMORY SERVER](#memory-server)
-  * [QA](#qa)
-  * [MT SERVICES](#mt-services)
-    + [MT engines](#mt-engines)
-  * [WEB SERVICES](#web-services)
-  * [APPEARANCE](#appearance)
-  * [KEYBOARD SHORTCUTS](#keyboard-shortcuts)
-    + [Miscellaneous keyboard shortcuts](#miscellaneous-keyboard-shortcuts)
-
-<!-- /TOC -->
-
 # CAFETRAN ESPRESSO - PREFERENCES
 
 *Updated for CafeTran Espresso 11 Poppy Seed Roll (2022)*
