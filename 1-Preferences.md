@@ -8,7 +8,7 @@ A handy tour of CafeTran Espresso's preferences.
 
 **ACCESSING PREFERENCES**
 
-You can access Preferences from the **Menu (Edit > Preferences)** (CafeTran > Preferences, for MacOS users) or directly from the **Dashboard** by clicking the button ≡ and choosing Preferences.
+You can access Preferences from the **Menu (Edit > Preferences)** or directly from the **Dashboard** by clicking the button ≡ and choosing Preferences.
 
 **EXPORT/IMPORT/RESET PREFERENCES**
 
