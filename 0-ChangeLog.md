@@ -24,14 +24,19 @@ Entries from 20130701 through to 20151128 have been curated by [Michael Beijer](
 
 The 11.0.1 update to CafeTran adds the following:
 
-  - the support for Cornish (kw-GB) language.
+- the support for Cornish (kw-GB) language.
 - a case-insensitive QA translation consistency check.
 - tags protection in locked fragments.
 - fixed an issue with quotes in IBM Watson API implementation.
 
-  
+The 11.0.2 update is available for download with the following changes:
 
-You can update following the steps in the announcement post above
+- the coloured icons is now the default option for CafeTran themes.
+- the list of DeepL.com MT languages has been updated.
+- project name (if present) and creation date can be displayed in the headers of translation memory matches.
+- showing the number of translation units in the translation memory pane when there are no matches for the current segment. If you click this number, the translation units present in the memory are displayed for navigation. The same feature has been added to the glossary showing the clickable number of entries.
+
+The 11.0.3 update fixes an issue with cookies from some websites.
 
 ## 10.9.1 - Apple Charlotte (20211002)
 
